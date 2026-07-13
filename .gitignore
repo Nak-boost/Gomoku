@@ -1,0 +1,70 @@
+# created by virtualenv automatically
+# =========================
+# Python缓存
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# PyCharm和编辑器配置
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# 当前项目根目录中的venv环境
+# =========================
+Lib/
+Scripts/
+Include/
+share/
+pyvenv.cfg
+
+# 其他常见虚拟环境目录
+.venv/
+venv/
+env/
+
+# =========================
+# 训练输出
+# =========================
+Logs/
+Checkpoints/
+logs/
+checkpoints/
+outputs/
+runs/
+
+# 模型权重
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# TensorBoard日志
+events.out.tfevents.*
+
+# =========================
+# 测试和工具缓存
+# =========================
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# =========================
+# 环境变量和私密信息
+# =========================
+.env
+.env.*
+*.key
+
+# =========================
+# Windows系统文件
+# =========================
+Thumbs.db
+Desktop.ini
+
+# macOS系统文件
+.DS_Store
